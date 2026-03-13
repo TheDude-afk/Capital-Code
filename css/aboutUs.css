@@ -1,0 +1,70 @@
+
+.title-card{
+    flex-direction: column;
+    background-color: #1180e1ff;
+    height: auto;
+    min-height: 100vh;
+    padding: 100px 20px;
+    display: flex;
+    position: relative;
+    top:0;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    margin-top: -115px  
+     
+}
+
+.text{
+    position:relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.icon{
+    position: relative;
+    display: flex;
+    justify-content: center;
+
+    /* margin-bottom: 400px; */
+    height: 30vw;
+    max-height: 300px;
+    top: 70px;
+    margin-bottom: 40px;
+    /* margin-left: -250px; */
+    /* transition: background-image 0.3s ease; */
+}
+
+.icon img{
+    position: absolute;
+    /* top: 0;
+    left: 0; */
+    /* width: auto; */
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+}
+
+.aboutUsContent{
+    padding-top: 200px;
+    padding-left: 90px;
+}
+
+.iconTwo {
+    border-radius: 0;
+    transition: border-radius 0.5s ease, transform 0.5s ease;
+}
+
+.iconOne {
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+
+
+.sub-title{
+    font-family: Garamond;
+    font-size: clamp(24px, 5vw, 40px);
+    color: rgba(240, 248, 255, 0.832);
+}

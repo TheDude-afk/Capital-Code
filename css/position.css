@@ -1,0 +1,92 @@
+.block{
+    position: fixed;
+    background-color: rgb(128, 128, 128);
+    right: 0px;
+    top:600px;
+    bottom: 0px;
+    width: 500px;
+}
+
+.sbau{
+
+    height: 10000px;
+
+}
+
+
+.time{
+    position:absolute;
+    right: 10px;
+    bottom: 10px;
+    background-color: black;
+    color:white;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.cross{
+    position:absolute;
+    height: 50px;
+    width: 50px;
+    object-fit: cover;
+    object-position: top;
+    left: -20px;
+    top: -20px;
+    border-radius: 25px;
+    z-index: 1;
+}
+
+.pucci{
+    position: relative;
+}
+
+
+.pucci:hover .detes{
+    opacity: 1;
+}
+
+
+.detes{
+    position: relative;
+    display: flex;
+    height: 100px;
+    width: 300px;
+    background-color: white;
+    box-shadow: 1.5px 1.5px 5px rgb(62, 60, 60);
+    border-radius: 15px;
+    left: -130px;
+    bottom: -40px;
+    padding-left: 5px;
+    opacity: 0;
+    transition: opacity  0.35s;
+    pointer-events: none;
+}
+
+.icon{
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;    /* Centers vertically */
+
+}
+
+.alignment{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-bottom: 10px;
+    padding-left: 20px;
+}
+
+.c{
+    height: 50px;
+    width: 50px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 25px;
+    align-self: center;
+}
+
+/* .cross .tool-tip {
+
+} */

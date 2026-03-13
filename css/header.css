@@ -1,0 +1,124 @@
+p{
+    padding: 0 0 0 0;
+    margin: 0;
+}
+
+
+.heading{
+    
+    display: flex;
+    top: 25px;
+    position: sticky;
+    background-color: antiquewhite;
+    height: 70px;
+    justify-content: space-between;
+    justify-content: space-around;
+    width: 90%;
+    margin-left: 5%;
+    border-radius: 10px;
+    /* justify-content: center; */
+    align-items: center;
+    background-color:rgb(132, 39, 231);
+    z-index: 2;
+    border-bottom-style: solid;
+    border-color: rgb(132, 39, 231);
+    border-width: 1px;
+    
+    /* border-bottom: 2px;
+    border-color: rgb(75, 167, 247); */
+    /* border: 1px solid #59a9ff;
+    border-bottom: #085db8; */
+}
+
+.heading p{
+    font-family: Arial, Helvetica, sans-serif;
+    /* letter-spacing: 0.09em; */
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+
+.videos,
+.aboutUs,
+.goals{
+    margin-left: 20px;
+    width:100px
+}
+
+.videos button,
+.aboutUs button,
+.goals button{
+    border-radius: 30px;
+    height: 50px;
+    width: 100px;
+    background-color: rgb(132, 39, 231);
+    border: none;
+}
+
+.videos button:hover,
+.aboutUs button:hover,
+.goals button:hover{
+    border-radius: 30px;
+    height: 50px;
+    width: 100px;
+    background-color: rgb(154, 39, 231);
+    border: none;
+}
+
+.videos button p,
+.aboutUs button p,
+.goals button p
+{
+    color: aliceblue;
+    font-size: 25px;
+    font-family: Garamond;
+}
+
+/* .goals{
+    width:50px
+}
+.aboutUS{
+    margin-left: 20px;
+} */
+
+
+.right-elements{
+    justify-content: space-between;
+    justify-content: space-around;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    width: 500px
+}
+
+.left-elements{
+    padding-left: 5%;
+    flex:1;
+}
+
+.left-elements img{
+    height: 50px;
+    width: auto;
+    margin: 0;  /* Ensures there's no extra margin */
+    padding: 0;
+    border-radius: 30px;
+    border: 1px;
+    /* border-style: dashed; */
+    /* border-color: rgba(6, 226, 255, 0); */
+}
+
+.left-elements button{
+    padding: 0 0 0 0;
+    line-height: 0;
+    border-radius: 30px;
+    border: 0px;
+}
+
+.left-elements button:hover{
+    box-shadow: 4px 7px 4px rgb(113, 2, 164);
+}
+
+/* .right-elements .videos{
+    align-items: center;
+} */

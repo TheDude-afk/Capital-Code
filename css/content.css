@@ -1,0 +1,8 @@
+.content{
+    position: relative;
+    height: 3500px;
+    background-color: rgb(245, 241, 229);
+    margin-top: -70px;
+    /* z-index: 20; */
+    border-radius: 40px;
+}
